@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎉 Birthday Wishes 🎉</title>
+<style>
+  body {
+    text-align: center;
+    background:radial-gradient(circle,#1e1a4b,#2c1b5b,#4b0082);
+color:#fff;
+    font-family:'Great vibes',cursive;
+font-size:9px;
+    margin: 0;
+    padding: 0;
+  }
+h1{
+color:gold;
+margin-top:50px;
+font-family: 'Cinzel Decorative',serif;
+font-size:25px;
+animation:glow 1s ease-in-out infinite alternate;
+}
+
+  @keyframes glow {
+    from { text-shadow: 0 0 10px #c0c0c0, 0 0 20px #66ccff; }
+    to { text-shadow: 0 0 20px #c0c0c0, 0 0 40px #99ddff; }
+  }
+button{
+background:white;
+border:none;
+color:black;
+padding:12px 30px;
+font-size:20px;
+border-radius:10px;
+cursor:pointer;
+margin-top:40px;
+transition:0.3s;
+}
+button:hover{background:pink;}
+
+#cake{
+margin-top: 20px ;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+.confetti {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background-color: gold;
+    top: 0;
+    animation: fall 3s linear infinite;
+  }
+  @keyframes fall {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+  }
+</style>
+</head>
+<body>
+
+<h1> Happy Birthday Gayu🎂</h1>
+<p style="font-size:19px;">Wishing you a very happy birthday🎊🎊,</p>
+<p style="font-size:19px;">Nee ipa irukura mari yepavum happy ya😍 jolly ya🤗 iru ok va,</p>
+<p style="font-size:19px;">So yetha pathiyum overthink🤔 panatha yethuva irunthalum yen kita solu</p> 
+<p style="font-size:19px;">I'm always there for you💞 and Thanks for being my BESTFRIEND😘</p>
+<p style="font-size:19px;">You're not just my "BEST FRIEND👩‍❤️‍👩"</p>
+<p style="font-size:19px;"> You're my "SECRET KEEPER📔"</p>
+<p style="font-size:19px;"> My"PERSONAL ADVICER💎"</p>
+<p style="font-size:19px;"> My"FOODIE PARTNER🍝"</p>
+<p style="font-size:19px;"> My "EVERYTHING💖💕" </p>
+<p style="font-size:19px;">So intha year birthday va jolly ya celebrate🎉🎉 panu</p>
+<p style="font-size:19px;">Once again wish you many more happy returns of the day GAYU🥰😍</p> 
+<button
+onclick="window.location.href='celebration.html'">click here</button>
+<script>
+function createConfetti() {
+  for (let i = 0; i < 40; i++) {
+    const confetti = document.createElement("div");
+    confetti.classList.add("confetti");
+    confetti.style.left = Math.random() * window.innerWidth + "px";
+    confetti.style.backgroundColor = ["#ff3399", "#ffcc00", "#00ccff", "#66ff66"][Math.floor(Math.random() * 4)];
+    confetti.style.animationDuration = 2 + Math.random() * 3 + "s";
+    document.body.appendChild(confetti);
+    setTimeout(() => confetti.remove(), 3000);
+  }
+}
+createConfetti();
+</script>
+
+</body>
+</html>
